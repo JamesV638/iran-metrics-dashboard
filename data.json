@@ -1,65 +1,65 @@
 {
-  "last_updated": "2026-11-27T21:52:14.544797",
+  "last_updated": "2026-12-01T03:41:20.620546",
   "baseline_date": "2026-02-27",
   "metrics": {
     "sp500": {
-      "value": 7297.49,
-      "change_pct": 6.11,
+      "value": 7344.73,
+      "change_pct": 6.8,
       "source": "Yahoo Finance",
       "live": true
     },
     "msci": {
-      "value": 4791.28,
-      "etf_price": 197.66,
-      "change_pct": 5.16,
+      "value": 4805.58,
+      "etf_price": 198.25,
+      "change_pct": 5.47,
       "source": "Yahoo Finance (URTH)",
       "live": true
     },
     "brent": {
-      "value": 90.84,
-      "change_pct": 33.84,
+      "value": 88.99,
+      "change_pct": 31.12,
       "source": "Yahoo Finance",
       "live": true
     },
     "wti": {
-      "value": 83.08,
-      "change_pct": 24.0,
+      "value": 83.43,
+      "change_pct": 24.52,
       "source": "Yahoo Finance",
       "live": true
     },
     "henryhub": {
-      "value": 3.49,
-      "change_pct": 10.83,
+      "value": 3.41,
+      "change_pct": 8.13,
       "source": "Yahoo Finance",
       "live": true
     },
     "vix": {
-      "value": 23.81,
-      "change_pct": 58.73,
+      "value": 21.96,
+      "change_pct": 46.4,
       "source": "Yahoo Finance",
       "live": true
     },
     "treasury": {
-      "value": 4.94,
-      "change_pct": 16.14,
+      "value": 4.92,
+      "change_pct": 15.84,
       "source": "Yahoo Finance",
       "live": true
     },
     "gold": {
-      "value": 3668.5,
-      "change_pct": 28.72,
+      "value": 3644.0,
+      "change_pct": 27.86,
       "source": "Yahoo Finance",
       "live": true
     },
     "copper": {
-      "value": 5.6,
-      "change_pct": 31.78,
+      "value": 5.59,
+      "change_pct": 31.44,
       "source": "Yahoo Finance",
       "live": true
     },
     "wheat": {
-      "value": 591.0,
-      "change_pct": 2.78,
+      "value": 595.5,
+      "change_pct": 3.57,
       "source": "Yahoo Finance",
       "live": true
     },
@@ -68,16 +68,11 @@
         "symbol": "XLK",
         "name": "Technology",
         "industries": "Semiconductors, Software, Hardware",
-        "price": 160.15,
+        "price": 161.85,
         "baseline": 210.5,
-        "change_pct": -23.92,
+        "change_pct": -23.11,
         "live": true,
         "history": [
-          {
-            "date": "2026-07-23",
-            "close": 178.24,
-            "volume": 7177000
-          },
           {
             "date": "2026-07-24",
             "close": 175.67,
@@ -521,26 +516,26 @@
           {
             "date": "2026-11-27",
             "close": 160.15,
-            "volume": 6994065
+            "volume": 7026200
+          },
+          {
+            "date": "2026-11-30",
+            "close": 161.85,
+            "volume": 12490100
           }
         ],
-        "week_change": 7.48,
-        "month_change": -16.15
+        "week_change": -0.33,
+        "month_change": -14.25
       },
       "xle": {
         "symbol": "XLE",
         "name": "Energy",
         "industries": "Oil & Gas, Energy Equipment",
-        "price": 61.67,
+        "price": 62.22,
         "baseline": 42.3,
-        "change_pct": 45.79,
+        "change_pct": 47.09,
         "live": true,
         "history": [
-          {
-            "date": "2026-07-23",
-            "close": 59.03,
-            "volume": 35838600
-          },
           {
             "date": "2026-07-24",
             "close": 59.27,
@@ -984,26 +979,26 @@
           {
             "date": "2026-11-27",
             "close": 61.67,
-            "volume": 20627193
+            "volume": 20955900
+          },
+          {
+            "date": "2026-11-30",
+            "close": 62.22,
+            "volume": 26293100
           }
         ],
-        "week_change": 1.92,
-        "month_change": -9.91
+        "week_change": 3.93,
+        "month_change": -9.45
       },
       "xlf": {
         "symbol": "XLF",
         "name": "Financials",
         "industries": "Banks, Insurance, Capital Markets",
-        "price": 57.16,
+        "price": 56.87,
         "baseline": 48.2,
-        "change_pct": 18.59,
+        "change_pct": 17.99,
         "live": true,
         "history": [
-          {
-            "date": "2026-07-23",
-            "close": 55.63,
-            "volume": 24311000
-          },
           {
             "date": "2026-07-24",
             "close": 56.11,
@@ -1447,26 +1442,26 @@
           {
             "date": "2026-11-27",
             "close": 57.16,
-            "volume": 21755235
+            "volume": 21859000
+          },
+          {
+            "date": "2026-11-30",
+            "close": 56.87,
+            "volume": 38757600
           }
         ],
-        "week_change": 4.75,
-        "month_change": 1.84
+        "week_change": 2.19,
+        "month_change": -0.12
       },
       "xlv": {
         "symbol": "XLV",
         "name": "Health Care",
         "industries": "Pharma, Biotech, Medical Devices",
-        "price": 184.2,
+        "price": 183.3,
         "baseline": 145.8,
-        "change_pct": 26.34,
+        "change_pct": 25.72,
         "live": true,
         "history": [
-          {
-            "date": "2026-07-23",
-            "close": 160.82,
-            "volume": 6448200
-          },
           {
             "date": "2026-07-24",
             "close": 161.95,
@@ -1910,26 +1905,26 @@
           {
             "date": "2026-11-27",
             "close": 184.2,
-            "volume": 5053969
+            "volume": 5295300
+          },
+          {
+            "date": "2026-11-30",
+            "close": 183.3,
+            "volume": 10987300
           }
         ],
-        "week_change": 3.93,
-        "month_change": 2.49
+        "week_change": 2.16,
+        "month_change": -0.4
       },
       "xly": {
         "symbol": "XLY",
         "name": "Consumer Discretionary",
         "industries": "Retail, Autos, Hotels",
-        "price": 119.97,
+        "price": 120.29,
         "baseline": 195.4,
-        "change_pct": -38.6,
+        "change_pct": -38.44,
         "live": true,
         "history": [
-          {
-            "date": "2026-07-23",
-            "close": 108.52,
-            "volume": 12650300
-          },
           {
             "date": "2026-07-24",
             "close": 109.17,
@@ -2373,26 +2368,26 @@
           {
             "date": "2026-11-27",
             "close": 119.97,
-            "volume": 5353346
+            "volume": 5501600
+          },
+          {
+            "date": "2026-11-30",
+            "close": 120.29,
+            "volume": 6296800
           }
         ],
-        "week_change": 6.68,
-        "month_change": 4.02
+        "week_change": 2.87,
+        "month_change": 3.52
       },
       "xlp": {
         "symbol": "XLP",
         "name": "Consumer Staples",
         "industries": "Food, Beverages, Household",
-        "price": 92.68,
+        "price": 91.21,
         "baseline": 78.5,
-        "change_pct": 18.06,
+        "change_pct": 16.19,
         "live": true,
         "history": [
-          {
-            "date": "2026-07-23",
-            "close": 82.67,
-            "volume": 10350900
-          },
           {
             "date": "2026-07-24",
             "close": 83.58,
@@ -2836,26 +2831,26 @@
           {
             "date": "2026-11-27",
             "close": 92.68,
-            "volume": 12163028
+            "volume": 12214800
+          },
+          {
+            "date": "2026-11-30",
+            "close": 91.21,
+            "volume": 19104000
           }
         ],
-        "week_change": 2.45,
-        "month_change": 6.73
+        "week_change": 0.92,
+        "month_change": 3.44
       },
       "xli": {
         "symbol": "XLI",
         "name": "Industrials",
         "industries": "Aerospace, Defense, Machinery",
-        "price": 165.56,
+        "price": 166.95,
         "baseline": 168.3,
-        "change_pct": -1.63,
+        "change_pct": -0.8,
         "live": true,
         "history": [
-          {
-            "date": "2026-07-23",
-            "close": 181.45,
-            "volume": 8556000
-          },
           {
             "date": "2026-07-24",
             "close": 182.17,
@@ -3299,26 +3294,26 @@
           {
             "date": "2026-11-27",
             "close": 165.56,
-            "volume": 6774991
+            "volume": 6784300
+          },
+          {
+            "date": "2026-11-30",
+            "close": 166.95,
+            "volume": 8411300
           }
         ],
-        "week_change": 5.88,
-        "month_change": -1.74
+        "week_change": 2.76,
+        "month_change": -1.87
       },
       "xlb": {
         "symbol": "XLB",
         "name": "Materials",
         "industries": "Chemicals, Metals, Mining",
-        "price": 52.15,
+        "price": 51.84,
         "baseline": 82.4,
-        "change_pct": -36.71,
+        "change_pct": -37.09,
         "live": true,
         "history": [
-          {
-            "date": "2026-07-23",
-            "close": 50.06,
-            "volume": 10925000
-          },
           {
             "date": "2026-07-24",
             "close": 51.03,
@@ -3762,26 +3757,26 @@
           {
             "date": "2026-11-27",
             "close": 52.15,
-            "volume": 10480261
+            "volume": 10545300
+          },
+          {
+            "date": "2026-11-30",
+            "close": 51.84,
+            "volume": 9847400
           }
         ],
-        "week_change": 7.88,
-        "month_change": 0.56
+        "week_change": 3.89,
+        "month_change": -1.31
       },
       "xlu": {
         "symbol": "XLU",
         "name": "Utilities",
         "industries": "Electric, Gas, Water",
-        "price": 43.73,
+        "price": 43.56,
         "baseline": 68.9,
-        "change_pct": -36.53,
+        "change_pct": -36.78,
         "live": true,
         "history": [
-          {
-            "date": "2026-07-23",
-            "close": 45.85,
-            "volume": 13696700
-          },
           {
             "date": "2026-07-24",
             "close": 45.95,
@@ -4225,26 +4220,26 @@
           {
             "date": "2026-11-27",
             "close": 43.73,
-            "volume": 13876581
+            "volume": 13886800
+          },
+          {
+            "date": "2026-11-30",
+            "close": 43.56,
+            "volume": 16347100
           }
         ],
-        "week_change": 2.44,
-        "month_change": 2.92
+        "week_change": 0.55,
+        "month_change": 0.97
       },
       "xlre": {
         "symbol": "XLRE",
         "name": "Real Estate",
         "industries": "REITs, Property Management",
-        "price": 44.14,
+        "price": 43.69,
         "baseline": 42.1,
-        "change_pct": 4.85,
+        "change_pct": 3.78,
         "live": true,
         "history": [
-          {
-            "date": "2026-07-23",
-            "close": 44.57,
-            "volume": 4746200
-          },
           {
             "date": "2026-07-24",
             "close": 45.57,
@@ -4688,26 +4683,26 @@
           {
             "date": "2026-11-27",
             "close": 44.14,
-            "volume": 4214256
+            "volume": 4314500
+          },
+          {
+            "date": "2026-11-30",
+            "close": 43.69,
+            "volume": 9190100
           }
         ],
-        "week_change": 3.96,
-        "month_change": 4.77
+        "week_change": 1.84,
+        "month_change": 1.46
       },
       "xlc": {
         "symbol": "XLC",
         "name": "Communication Services",
         "industries": "Media, Telecom, Entertainment",
-        "price": 107.48,
+        "price": 109.26,
         "baseline": 82.7,
-        "change_pct": 29.96,
+        "change_pct": 32.12,
         "live": true,
         "history": [
-          {
-            "date": "2026-07-23",
-            "close": 105.03,
-            "volume": 12517500
-          },
           {
             "date": "2026-07-24",
             "close": 105.95,
@@ -5151,11 +5146,16 @@
           {
             "date": "2026-11-27",
             "close": 107.48,
-            "volume": 2783493
+            "volume": 2789300
+          },
+          {
+            "date": "2026-11-30",
+            "close": 109.26,
+            "volume": 5059400
           }
         ],
-        "week_change": 7.45,
-        "month_change": 4.21
+        "week_change": 5.46,
+        "month_change": 7.95
       }
     },
     "supply_chain_live": {
@@ -5163,9 +5163,9 @@
         "symbol": "ALI=F",
         "name": "Aluminum",
         "category": "metals",
-        "price": 2786.0,
+        "price": 2801.0,
         "baseline": 2450.0,
-        "change_pct": 13.71,
+        "change_pct": 14.33,
         "status": "stable",
         "unit": "$/ton",
         "live": true
@@ -5174,9 +5174,9 @@
         "symbol": "^SPGSIN",
         "name": "Nickel",
         "category": "metals",
-        "price": 538.96,
+        "price": 536.97,
         "baseline": 16500.0,
-        "change_pct": -96.73,
+        "change_pct": -96.75,
         "status": "easing",
         "unit": "$/ton",
         "live": true
@@ -5185,9 +5185,9 @@
         "symbol": "URA",
         "name": "Uranium (ETF)",
         "category": "energy",
-        "price": 29.17,
+        "price": 29.84,
         "baseline": 28.5,
-        "change_pct": 2.35,
+        "change_pct": 4.7,
         "status": "stable",
         "unit": "$",
         "live": true
@@ -5196,9 +5196,9 @@
         "symbol": "LIT",
         "name": "Lithium (ETF)",
         "category": "battery",
-        "price": 55.27,
+        "price": 56.16,
         "baseline": 42.0,
-        "change_pct": 31.6,
+        "change_pct": 33.71,
         "status": "stressed",
         "unit": "$",
         "live": true
@@ -5207,9 +5207,9 @@
         "symbol": "BDRY",
         "name": "Dry Bulk Shipping",
         "category": "shipping",
-        "price": 12.84,
+        "price": 13.01,
         "baseline": 8.5,
-        "change_pct": 51.06,
+        "change_pct": 53.06,
         "status": "elevated",
         "unit": "$",
         "live": true
@@ -5218,9 +5218,9 @@
         "symbol": "MOS",
         "name": "Fertilizers (Mosaic)",
         "category": "agriculture",
-        "price": 21.04,
+        "price": 21.03,
         "baseline": 48.0,
-        "change_pct": -56.17,
+        "change_pct": -56.19,
         "status": "easing",
         "unit": "$",
         "live": true
@@ -5229,9 +5229,9 @@
         "symbol": "REMX",
         "name": "Rare Earth Metals",
         "category": "metals",
-        "price": 45.42,
+        "price": 45.91,
         "baseline": 68.0,
-        "change_pct": -33.21,
+        "change_pct": -32.49,
         "status": "easing",
         "unit": "$",
         "live": true
@@ -5240,9 +5240,9 @@
         "symbol": "SLX",
         "name": "Steel",
         "category": "metals",
-        "price": 93.12,
+        "price": 94.12,
         "baseline": 78.0,
-        "change_pct": 19.39,
+        "change_pct": 20.67,
         "status": "stressed",
         "unit": "$",
         "live": true
@@ -5251,9 +5251,9 @@
         "symbol": "DBA",
         "name": "Agriculture",
         "category": "agriculture",
-        "price": 26.75,
+        "price": 26.47,
         "baseline": 22.5,
-        "change_pct": 18.89,
+        "change_pct": 17.64,
         "status": "stressed",
         "unit": "$",
         "live": true
@@ -5262,8 +5262,8 @@
         "symbol": "SOYB",
         "name": "Soybeans (ETF)",
         "category": "agriculture",
-        "price": 26.52,
-        "baseline": 26.520000457763672,
+        "price": 26.35,
+        "baseline": 26.350000381469727,
         "change_pct": 0.0,
         "status": "stable",
         "unit": "$",
@@ -5273,8 +5273,8 @@
         "symbol": "CORN",
         "name": "Corn (ETF)",
         "category": "agriculture",
-        "price": 17.47,
-        "baseline": 17.469999313354492,
+        "price": 17.26,
+        "baseline": 17.260000228881836,
         "change_pct": 0.0,
         "status": "stable",
         "unit": "$",
@@ -5284,8 +5284,8 @@
         "symbol": "PALL",
         "name": "Palladium",
         "category": "metals",
-        "price": 16.15,
-        "baseline": 16.149999618530273,
+        "price": 16.07,
+        "baseline": 16.06999969482422,
         "change_pct": 0.0,
         "status": "stable",
         "unit": "$",
@@ -5295,8 +5295,8 @@
         "symbol": "PPLT",
         "name": "Platinum",
         "category": "metals",
-        "price": 11.97,
-        "baseline": 11.970000267028809,
+        "price": 11.86,
+        "baseline": 11.859999656677246,
         "change_pct": 0.0,
         "status": "stable",
         "unit": "$",
@@ -5901,7 +5901,7 @@
               "note": "Industry-first HBM3 to NVIDIA; mass production began June 2022.",
               "color": "bg-emerald-100 text-emerald-700 border-emerald-200 dark:bg-emerald-900/30 dark:text-emerald-300 dark:border-emerald-800",
               "provenance": {
-                "last_updated": "2026-11-23T09:02:17.898Z",
+                "last_updated": "2026-11-30T09:02:01.871Z",
                 "source_type": "research",
                 "confidence_tier": "medium",
                 "dataset_version": "hbmData-v1.0"
@@ -6135,10 +6135,10 @@
           "updated": "2026-10-13T05:41:10.843Z",
           "data_freshness": {
             "validated_through": "2026-10-01",
-            "age_days": 57,
+            "age_days": 60,
             "expected_cadence_days": 31,
             "stale": false,
-            "note": "qualificationFeed: Confirmed 2026-11-23 (4d ago); within the ~7d refresh cadence. bitDemand: Confirmed 2026-10-01 (57d ago); within the ~31d refresh cadence."
+            "note": "qualificationFeed: Confirmed 2026-11-30 (0d ago); within the ~7d refresh cadence. bitDemand: Confirmed 2026-10-01 (60d ago); within the ~31d refresh cadence."
           },
           "table_freshness": {
             "accelerators": {
@@ -6176,15 +6176,15 @@
             "qualificationFeed": {
               "kind": "refreshed",
               "refresh": "hbm-qual-refresh, Mondays 09:00 UTC \u2014 searches the source beat and auto-publishes corroborated status changes",
-              "last_checked": "2026-11-23T09:02:17.898+00:00",
+              "last_checked": "2026-11-30T09:02:01.871+00:00",
               "last_changed": "2026-10-13T05:41:10.843628+00:00",
               "last_changed_basis": "row_timestamp",
               "data_freshness": {
-                "validated_through": "2026-11-23",
-                "age_days": 4,
+                "validated_through": "2026-11-30",
+                "age_days": 0,
                 "expected_cadence_days": 7,
                 "stale": false,
-                "note": "Confirmed 2026-11-23 (4d ago); within the ~7d refresh cadence."
+                "note": "Confirmed 2026-11-30 (0d ago); within the ~7d refresh cadence."
               }
             },
             "revenueForecast": {
@@ -6219,10 +6219,10 @@
               "last_changed_basis": "observed_week",
               "data_freshness": {
                 "validated_through": "2026-10-01",
-                "age_days": 57,
+                "age_days": 60,
                 "expected_cadence_days": 31,
                 "stale": false,
-                "note": "Confirmed 2026-10-01 (57d ago); within the ~31d refresh cadence."
+                "note": "Confirmed 2026-10-01 (60d ago); within the ~31d refresh cadence."
               }
             }
           },
@@ -6260,7 +6260,7 @@
           "feedback": "Shape the paid tier \u2014 what would make this worth paying for? https://siliconanalysts.com/roadmap",
           "freshness": {
             "cadence": "Mixed \u2014 qualificationFeed is re-checked Mondays 09:00 UTC; bitDemand refreshes MONTHLY (1st, 10:00 UTC \u2014 derived shipment-mix \u00d7 per-SKU HBM content, published as ranges); accelerators, specs and validationChecks are hand-curated and the editorial tables are revised by hand, so neither moves on a schedule; spotPrices is retired. meta.table_freshness dates each sub-table.",
-            "next_refresh": "2026-11-30T09:00:00.000Z",
+            "next_refresh": "2026-12-07T09:00:00.000Z",
             "delta_check": "https://siliconanalysts.com/api/v1/changes?window=7d \u2014 the cheap way to stay current. An empty movements list means nothing moved past its significance threshold: that is signal, not staleness. CoWoS capacity, foundry utilization, node-ramp, HBM bit-share and HBM bonding-yield signals have not been collected since the 2026-10-26 run (the weekly capacity refresh is paused), so no movement is detected for them."
           }
         }
@@ -6290,7 +6290,7 @@
             },
             "maturity": {
               "status": "Early",
-              "yieldRisk": "Low"
+              "yieldRisk": "Medium"
             },
             "source": "3 public sources",
             "citation": "Point $20,000 (multi-source consensus, 2026-08-03 refresh); band restored 2026-08-23 per owner ruling \u2014 public N3 prints span Tom's Hardware ~$18,000 (2024, analyst-sourced) to TrendForce $25,000-27,000 (Oct 2025)",
@@ -6773,10 +6773,10 @@
           "data_as_of": "2026-08-23",
           "data_freshness": {
             "validated_through": "2026-10-15",
-            "age_days": 43,
+            "age_days": 46,
             "expected_cadence_days": 7,
             "stale": true,
-            "note": "STALE: last confirmed 2026-10-15 (43d ago) \u2014 overdue vs the ~7d refresh cadence. The scheduled refresh has not re-validated this data."
+            "note": "STALE: last confirmed 2026-10-15 (46d ago) \u2014 overdue vs the ~7d refresh cadence. The scheduled refresh has not re-validated this data."
           },
           "dataSources": "TrendForce, Morgan Stanley, CSET, TechInsights, IEDM, public filings",
           "apiVersion": "1",
@@ -6785,7 +6785,7 @@
           "feedback": "Shape the paid tier \u2014 what would make this worth paying for? https://siliconanalysts.com/roadmap",
           "freshness": {
             "cadence": "Weekly \u2014 wafer pricing refresh runs Mondays 11:30 UTC (multi-source corroborated, $250-grained).",
-            "next_refresh": "2026-11-30T11:30:00.000Z",
+            "next_refresh": "2026-12-07T11:30:00.000Z",
             "delta_check": "https://siliconanalysts.com/api/v1/changes?window=7d \u2014 the cheap way to stay current. An empty movements list means nothing moved past its significance threshold: that is signal, not staleness. CoWoS capacity, foundry utilization, node-ramp, HBM bit-share and HBM bonding-yield signals have not been collected since the 2026-10-26 run (the weekly capacity refresh is paused), so no movement is detected for them."
           }
         }
