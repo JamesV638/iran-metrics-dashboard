@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T19:27:40.931405",
+  "last_updated": "2026-12-24T23:59:53.317610",
   "baseline_date": "2026-02-27",
   "metrics": {
     "sp500": {
@@ -41,7 +41,7 @@
     },
     "treasury": {
       "value": 5.03,
-      "change_pct": 18.35,
+      "change_pct": 18.31,
       "source": "Yahoo Finance",
       "live": true
     },
@@ -521,7 +521,7 @@
           {
             "date": "2026-12-24",
             "close": 167.56,
-            "volume": 3465403
+            "volume": 3610134
           }
         ],
         "week_change": -0.27,
@@ -984,7 +984,7 @@
           {
             "date": "2026-12-24",
             "close": 62.08,
-            "volume": 10297583
+            "volume": 10345279
           }
         ],
         "week_change": 4.07,
@@ -1447,7 +1447,7 @@
           {
             "date": "2026-12-24",
             "close": 56.1,
-            "volume": 11903944
+            "volume": 12018740
           }
         ],
         "week_change": 2.56,
@@ -1910,7 +1910,7 @@
           {
             "date": "2026-12-24",
             "close": 181.48,
-            "volume": 3369112
+            "volume": 3405934
           }
         ],
         "week_change": 2.34,
@@ -2373,7 +2373,7 @@
           {
             "date": "2026-12-24",
             "close": 119.01,
-            "volume": 2777108
+            "volume": 2779402
           }
         ],
         "week_change": 1.37,
@@ -2836,7 +2836,7 @@
           {
             "date": "2026-12-24",
             "close": 89.01,
-            "volume": 4272417
+            "volume": 4363834
           }
         ],
         "week_change": 0.86,
@@ -3299,7 +3299,7 @@
           {
             "date": "2026-12-24",
             "close": 169.66,
-            "volume": 2739763
+            "volume": 2826764
           }
         ],
         "week_change": 2.56,
@@ -3762,7 +3762,7 @@
           {
             "date": "2026-12-24",
             "close": 49.73,
-            "volume": 3934113
+            "volume": 3982224
           }
         ],
         "week_change": 2.41,
@@ -4225,7 +4225,7 @@
           {
             "date": "2026-12-24",
             "close": 43.69,
-            "volume": 6369830
+            "volume": 6449502
           }
         ],
         "week_change": 2.51,
@@ -4688,7 +4688,7 @@
           {
             "date": "2026-12-24",
             "close": 45.17,
-            "volume": 2980443
+            "volume": 3007486
           }
         ],
         "week_change": 2.96,
@@ -5151,7 +5151,7 @@
           {
             "date": "2026-12-24",
             "close": 118.03,
-            "volume": 3107349
+            "volume": 3155207
           }
         ],
         "week_change": 3.88,
@@ -5174,9 +5174,9 @@
         "symbol": "^SPGSIN",
         "name": "Nickel",
         "category": "metals",
-        "price": 521.72,
+        "price": 523.13,
         "baseline": 16500.0,
-        "change_pct": -96.84,
+        "change_pct": -96.83,
         "status": "easing",
         "unit": "$/ton",
         "live": true
