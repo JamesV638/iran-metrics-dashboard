@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T23:59:53.317610",
+  "last_updated": "2026-12-25T19:15:02.744532",
   "baseline_date": "2026-02-27",
   "metrics": {
     "sp500": {
@@ -16,8 +16,8 @@
       "live": true
     },
     "brent": {
-      "value": 88.22,
-      "change_pct": 29.98,
+      "value": 90.8,
+      "change_pct": 33.79,
       "source": "Yahoo Finance",
       "live": true
     },
@@ -28,8 +28,8 @@
       "live": true
     },
     "henryhub": {
-      "value": 3.12,
-      "change_pct": -0.79,
+      "value": 3.44,
+      "change_pct": 9.33,
       "source": "Yahoo Finance",
       "live": true
     },
@@ -52,8 +52,8 @@
       "live": true
     },
     "copper": {
-      "value": 5.51,
-      "change_pct": 29.73,
+      "value": 5.45,
+      "change_pct": 28.35,
       "source": "Yahoo Finance",
       "live": true
     },
@@ -521,7 +521,7 @@
           {
             "date": "2026-12-24",
             "close": 167.56,
-            "volume": 3610134
+            "volume": 3610100
           }
         ],
         "week_change": -0.27,
@@ -984,7 +984,7 @@
           {
             "date": "2026-12-24",
             "close": 62.08,
-            "volume": 10345279
+            "volume": 10345300
           }
         ],
         "week_change": 4.07,
@@ -1447,7 +1447,7 @@
           {
             "date": "2026-12-24",
             "close": 56.1,
-            "volume": 12018740
+            "volume": 12018700
           }
         ],
         "week_change": 2.56,
@@ -1910,7 +1910,7 @@
           {
             "date": "2026-12-24",
             "close": 181.48,
-            "volume": 3405934
+            "volume": 3405900
           }
         ],
         "week_change": 2.34,
@@ -2373,7 +2373,7 @@
           {
             "date": "2026-12-24",
             "close": 119.01,
-            "volume": 2779402
+            "volume": 2779400
           }
         ],
         "week_change": 1.37,
@@ -2836,7 +2836,7 @@
           {
             "date": "2026-12-24",
             "close": 89.01,
-            "volume": 4363834
+            "volume": 4363800
           }
         ],
         "week_change": 0.86,
@@ -3299,7 +3299,7 @@
           {
             "date": "2026-12-24",
             "close": 169.66,
-            "volume": 2826764
+            "volume": 2826800
           }
         ],
         "week_change": 2.56,
@@ -3762,7 +3762,7 @@
           {
             "date": "2026-12-24",
             "close": 49.73,
-            "volume": 3982224
+            "volume": 3982200
           }
         ],
         "week_change": 2.41,
@@ -4225,7 +4225,7 @@
           {
             "date": "2026-12-24",
             "close": 43.69,
-            "volume": 6449502
+            "volume": 6449500
           }
         ],
         "week_change": 2.51,
@@ -4688,7 +4688,7 @@
           {
             "date": "2026-12-24",
             "close": 45.17,
-            "volume": 3007486
+            "volume": 3007500
           }
         ],
         "week_change": 2.96,
@@ -5151,7 +5151,7 @@
           {
             "date": "2026-12-24",
             "close": 118.03,
-            "volume": 3155207
+            "volume": 3155200
           }
         ],
         "week_change": 3.88,
@@ -5163,9 +5163,9 @@
         "symbol": "ALI=F",
         "name": "Aluminum",
         "category": "metals",
-        "price": 2644.5,
+        "price": 2735.5,
         "baseline": 2450.0,
-        "change_pct": 7.94,
+        "change_pct": 11.65,
         "status": "stable",
         "unit": "$/ton",
         "live": true
@@ -5242,7 +5242,7 @@
         "category": "metals",
         "price": 92.55,
         "baseline": 78.0,
-        "change_pct": 18.66,
+        "change_pct": 18.65,
         "status": "stressed",
         "unit": "$",
         "live": true
@@ -6135,10 +6135,10 @@
           "updated": "2026-11-30T00:00:00.000Z",
           "data_freshness": {
             "validated_through": "2026-12-01",
-            "age_days": 23,
+            "age_days": 24,
             "expected_cadence_days": 31,
             "stale": false,
-            "note": "qualificationFeed: Confirmed 2026-12-21 (3d ago); within the ~7d refresh cadence. bitDemand: Confirmed 2026-12-01 (23d ago); within the ~31d refresh cadence."
+            "note": "qualificationFeed: Confirmed 2026-12-21 (4d ago); within the ~7d refresh cadence. bitDemand: Confirmed 2026-12-01 (24d ago); within the ~31d refresh cadence."
           },
           "table_freshness": {
             "accelerators": {
@@ -6181,10 +6181,10 @@
               "last_changed_basis": "row_timestamp",
               "data_freshness": {
                 "validated_through": "2026-12-21",
-                "age_days": 3,
+                "age_days": 4,
                 "expected_cadence_days": 7,
                 "stale": false,
-                "note": "Confirmed 2026-12-21 (3d ago); within the ~7d refresh cadence."
+                "note": "Confirmed 2026-12-21 (4d ago); within the ~7d refresh cadence."
               }
             },
             "revenueForecast": {
@@ -6219,10 +6219,10 @@
               "last_changed_basis": "observed_week",
               "data_freshness": {
                 "validated_through": "2026-12-01",
-                "age_days": 23,
+                "age_days": 24,
                 "expected_cadence_days": 31,
                 "stale": false,
-                "note": "Confirmed 2026-12-01 (23d ago); within the ~31d refresh cadence."
+                "note": "Confirmed 2026-12-01 (24d ago); within the ~31d refresh cadence."
               }
             }
           },
@@ -6773,10 +6773,10 @@
           "data_as_of": "2026-08-23",
           "data_freshness": {
             "validated_through": "2026-10-15",
-            "age_days": 70,
+            "age_days": 71,
             "expected_cadence_days": 7,
             "stale": true,
-            "note": "STALE: last confirmed 2026-10-15 (70d ago) \u2014 overdue vs the ~7d refresh cadence. The scheduled refresh has not re-validated this data."
+            "note": "STALE: last confirmed 2026-10-15 (71d ago) \u2014 overdue vs the ~7d refresh cadence. The scheduled refresh has not re-validated this data."
           },
           "dataSources": "TrendForce, Morgan Stanley, CSET, TechInsights, IEDM, public filings",
           "apiVersion": "1",
