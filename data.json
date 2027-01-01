@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T01:50:01.585655",
+  "last_updated": "2027-01-01T20:44:24.452291",
   "baseline_date": "2026-02-27",
   "metrics": {
     "sp500": {
@@ -16,20 +16,20 @@
       "live": true
     },
     "brent": {
-      "value": 90.26,
-      "change_pct": 32.99,
+      "value": 90.33,
+      "change_pct": 33.09,
       "source": "Yahoo Finance",
       "live": true
     },
     "wti": {
-      "value": 80.64,
-      "change_pct": 20.36,
+      "value": 80.87,
+      "change_pct": 20.7,
       "source": "Yahoo Finance",
       "live": true
     },
     "henryhub": {
-      "value": 2.7,
-      "change_pct": -14.38,
+      "value": 2.69,
+      "change_pct": -14.63,
       "source": "Yahoo Finance",
       "live": true
     },
@@ -46,14 +46,14 @@
       "live": true
     },
     "gold": {
-      "value": 3588.9,
-      "change_pct": 25.93,
+      "value": 3596.7,
+      "change_pct": 26.2,
       "source": "Yahoo Finance",
       "live": true
     },
     "copper": {
-      "value": 6.03,
-      "change_pct": 41.79,
+      "value": 5.98,
+      "change_pct": 40.74,
       "source": "Yahoo Finance",
       "live": true
     },
@@ -73,11 +73,6 @@
         "change_pct": -22.57,
         "live": true,
         "history": [
-          {
-            "date": "2026-08-24",
-            "close": 179.57,
-            "volume": 6540100
-          },
           {
             "date": "2026-08-25",
             "close": 181.25,
@@ -522,10 +517,15 @@
             "date": "2026-12-30",
             "close": 165.25,
             "volume": 9880200
+          },
+          {
+            "date": "2026-12-31",
+            "close": 162.99,
+            "volume": 8038100
           }
         ],
-        "week_change": -2.29,
-        "month_change": 0.86
+        "week_change": -2.73,
+        "month_change": -1.39
       },
       "xle": {
         "symbol": "XLE",
@@ -536,11 +536,6 @@
         "change_pct": 48.32,
         "live": true,
         "history": [
-          {
-            "date": "2026-08-24",
-            "close": 62.32,
-            "volume": 23007900
-          },
           {
             "date": "2026-08-25",
             "close": 61.28,
@@ -985,10 +980,15 @@
             "date": "2026-12-30",
             "close": 62.67,
             "volume": 16875200
+          },
+          {
+            "date": "2026-12-31",
+            "close": 62.74,
+            "volume": 22210300
           }
         ],
-        "week_change": 1.95,
-        "month_change": 1.5
+        "week_change": 1.06,
+        "month_change": 0.11
       },
       "xlf": {
         "symbol": "XLF",
@@ -999,11 +999,6 @@
         "change_pct": 13.9,
         "live": true,
         "history": [
-          {
-            "date": "2026-08-24",
-            "close": 57.79,
-            "volume": 31462900
-          },
           {
             "date": "2026-08-25",
             "close": 57.88,
@@ -1448,10 +1443,15 @@
             "date": "2026-12-30",
             "close": 55.43,
             "volume": 18815100
+          },
+          {
+            "date": "2026-12-31",
+            "close": 54.9,
+            "volume": 26047700
           }
         ],
-        "week_change": -1.12,
-        "month_change": -3.09
+        "week_change": -2.14,
+        "month_change": -3.04
       },
       "xlv": {
         "symbol": "XLV",
@@ -1462,11 +1462,6 @@
         "change_pct": 23.22,
         "live": true,
         "history": [
-          {
-            "date": "2026-08-24",
-            "close": 173.34,
-            "volume": 5930800
-          },
           {
             "date": "2026-08-25",
             "close": 173.92,
@@ -1911,10 +1906,15 @@
             "date": "2026-12-30",
             "close": 180.7,
             "volume": 7164700
+          },
+          {
+            "date": "2026-12-31",
+            "close": 179.66,
+            "volume": 7459000
           }
         ],
-        "week_change": -0.06,
-        "month_change": -1.59
+        "week_change": -1.0,
+        "month_change": -0.22
       },
       "xly": {
         "symbol": "XLY",
@@ -1925,11 +1925,6 @@
         "change_pct": -40.21,
         "live": true,
         "history": [
-          {
-            "date": "2026-08-24",
-            "close": 117.77,
-            "volume": 4662300
-          },
           {
             "date": "2026-08-25",
             "close": 117.42,
@@ -2374,10 +2369,15 @@
             "date": "2026-12-30",
             "close": 117.68,
             "volume": 4152900
+          },
+          {
+            "date": "2026-12-31",
+            "close": 116.83,
+            "volume": 4907600
           }
         ],
-        "week_change": -1.32,
-        "month_change": -2.65
+        "week_change": -1.83,
+        "month_change": -3.55
       },
       "xlp": {
         "symbol": "XLP",
@@ -2388,11 +2388,6 @@
         "change_pct": 11.95,
         "live": true,
         "history": [
-          {
-            "date": "2026-08-24",
-            "close": 86.01,
-            "volume": 9105200
-          },
           {
             "date": "2026-08-25",
             "close": 85.1,
@@ -2837,10 +2832,15 @@
             "date": "2026-12-30",
             "close": 88.1,
             "volume": 8137500
+          },
+          {
+            "date": "2026-12-31",
+            "close": 87.88,
+            "volume": 6721800
           }
         ],
-        "week_change": -0.55,
-        "month_change": -2.68
+        "week_change": -1.27,
+        "month_change": -1.94
       },
       "xli": {
         "symbol": "XLI",
@@ -2851,11 +2851,6 @@
         "change_pct": -1.73,
         "live": true,
         "history": [
-          {
-            "date": "2026-08-24",
-            "close": 177.93,
-            "volume": 5242400
-          },
           {
             "date": "2026-08-25",
             "close": 177.34,
@@ -3300,10 +3295,15 @@
             "date": "2026-12-30",
             "close": 167.89,
             "volume": 4574600
+          },
+          {
+            "date": "2026-12-31",
+            "close": 165.39,
+            "volume": 6546200
           }
         ],
-        "week_change": -1.89,
-        "month_change": -0.61
+        "week_change": -2.52,
+        "month_change": -2.4
       },
       "xlb": {
         "symbol": "XLB",
@@ -3314,11 +3314,6 @@
         "change_pct": -40.63,
         "live": true,
         "history": [
-          {
-            "date": "2026-08-24",
-            "close": 52.9,
-            "volume": 12836600
-          },
           {
             "date": "2026-08-25",
             "close": 52.9,
@@ -3763,10 +3758,15 @@
             "date": "2026-12-30",
             "close": 49.13,
             "volume": 8084300
+          },
+          {
+            "date": "2026-12-31",
+            "close": 48.92,
+            "volume": 10294900
           }
         ],
-        "week_change": -0.79,
-        "month_change": -4.86
+        "week_change": -1.63,
+        "month_change": -4.6
       },
       "xlu": {
         "symbol": "XLU",
@@ -3777,11 +3777,6 @@
         "change_pct": -38.14,
         "live": true,
         "history": [
-          {
-            "date": "2026-08-24",
-            "close": 42.56,
-            "volume": 20055700
-          },
           {
             "date": "2026-08-25",
             "close": 42.64,
@@ -4226,10 +4221,15 @@
             "date": "2026-12-30",
             "close": 43.0,
             "volume": 12244400
+          },
+          {
+            "date": "2026-12-31",
+            "close": 42.62,
+            "volume": 13057500
           }
         ],
-        "week_change": -1.68,
-        "month_change": -1.37
+        "week_change": -2.45,
+        "month_change": -2.09
       },
       "xlre": {
         "symbol": "XLRE",
@@ -4240,11 +4240,6 @@
         "change_pct": 3.8,
         "live": true,
         "history": [
-          {
-            "date": "2026-08-24",
-            "close": 44.52,
-            "volume": 4020900
-          },
           {
             "date": "2026-08-25",
             "close": 44.55,
@@ -4689,10 +4684,15 @@
             "date": "2026-12-30",
             "close": 44.29,
             "volume": 5683700
+          },
+          {
+            "date": "2026-12-31",
+            "close": 43.7,
+            "volume": 5347700
           }
         ],
-        "week_change": -2.11,
-        "month_change": 0.99
+        "week_change": -3.25,
+        "month_change": 1.3
       },
       "xlc": {
         "symbol": "XLC",
@@ -4703,11 +4703,6 @@
         "change_pct": 37.75,
         "live": true,
         "history": [
-          {
-            "date": "2026-08-24",
-            "close": 111.59,
-            "volume": 4133500
-          },
           {
             "date": "2026-08-25",
             "close": 112.44,
@@ -5152,10 +5147,15 @@
             "date": "2026-12-30",
             "close": 114.5,
             "volume": 6370600
+          },
+          {
+            "date": "2026-12-31",
+            "close": 113.92,
+            "volume": 4736800
           }
         ],
-        "week_change": -2.32,
-        "month_change": 4.6
+        "week_change": -3.48,
+        "month_change": 3.07
       }
     },
     "supply_chain_live": {
@@ -5163,9 +5163,9 @@
         "symbol": "ALI=F",
         "name": "Aluminum",
         "category": "metals",
-        "price": 2547.75,
+        "price": 2608.0,
         "baseline": 2450.0,
-        "change_pct": 3.99,
+        "change_pct": 6.45,
         "status": "stable",
         "unit": "$/ton",
         "live": true
@@ -5242,7 +5242,7 @@
         "category": "metals",
         "price": 91.65,
         "baseline": 78.0,
-        "change_pct": 17.49,
+        "change_pct": 17.5,
         "status": "stressed",
         "unit": "$",
         "live": true
@@ -5263,7 +5263,7 @@
         "name": "Soybeans (ETF)",
         "category": "agriculture",
         "price": 26.56,
-        "baseline": 26.56,
+        "baseline": 26.559999465942383,
         "change_pct": 0.0,
         "status": "stable",
         "unit": "$",
@@ -5274,7 +5274,7 @@
         "name": "Corn (ETF)",
         "category": "agriculture",
         "price": 16.9,
-        "baseline": 16.9,
+        "baseline": 16.899999618530273,
         "change_pct": 0.0,
         "status": "stable",
         "unit": "$",
@@ -5285,7 +5285,7 @@
         "name": "Palladium",
         "category": "metals",
         "price": 17.13,
-        "baseline": 17.13,
+        "baseline": 17.1299991607666,
         "change_pct": 0.0,
         "status": "stable",
         "unit": "$",
@@ -5296,7 +5296,7 @@
         "name": "Platinum",
         "category": "metals",
         "price": 13.05,
-        "baseline": 13.05,
+        "baseline": 13.050000190734863,
         "change_pct": 0.0,
         "status": "stable",
         "unit": "$",
@@ -6108,21 +6108,21 @@
               "metric": "hbm_bits_customer_type",
               "entity": "hyperscaler_asic",
               "period": "2026",
-              "value_text": "\u22480.04\u20130.53 EB (TPU + Trainium)",
-              "value_num": 0.29,
-              "value_min": 0.04,
-              "value_max": 0.53,
+              "value_text": "\u22480.13\u20130.54 EB (MTIA + Maia + TPU + Trainium)",
+              "value_num": 0.34,
+              "value_min": 0.13,
+              "value_max": 0.54,
               "unit": "EB",
-              "observed_week": "2026-11-30",
+              "observed_week": "2026-12-28",
               "as_of": "2026-01-01",
               "confidence": "low",
               "agreement": "strong",
-              "independent_sources": 5,
-              "source_url": "https://presenc.ai/research/gpu-shipment-tracker-blackwell-rubin-2026",
-              "evidence": "Derived: sum of SKU-class bit-demand bands for hyperscaler_asic families (TPU, Trainium), 2026. 1 EB = 10^9 GB. NOT a workload split \u2014 customer-type cut.",
+              "independent_sources": 2,
+              "source_url": "https://presenc.ai/research/hyperscaler-custom-silicon-tracker-2026",
+              "evidence": "Derived: sum of SKU-class bit-demand bands for hyperscaler_asic families (MTIA, Maia, TPU, Trainium), 2026. 1 EB = 10^9 GB. NOT a workload split \u2014 customer-type cut.",
               "source_class": null,
               "provenance": {
-                "last_updated": "2026-12-01T10:00:55.496Z",
+                "last_updated": "2027-01-01T10:00:50.298Z",
                 "source_type": "derived",
                 "confidence_tier": "medium",
                 "dataset_version": "hbmData-v1.0"
@@ -6132,13 +6132,13 @@
         },
         "meta": {
           "source": "Silicon Analysts",
-          "updated": "2026-11-30T00:00:00.000Z",
+          "updated": "2026-12-28T00:00:00.000Z",
           "data_freshness": {
-            "validated_through": "2026-12-01",
-            "age_days": 30,
-            "expected_cadence_days": 31,
+            "validated_through": "2026-12-28",
+            "age_days": 4,
+            "expected_cadence_days": 7,
             "stale": false,
-            "note": "qualificationFeed: Confirmed 2026-12-28 (3d ago); within the ~7d refresh cadence. bitDemand: Confirmed 2026-12-01 (30d ago); within the ~31d refresh cadence."
+            "note": "qualificationFeed: Confirmed 2026-12-28 (4d ago); within the ~7d refresh cadence. bitDemand: Confirmed 2027-01-01 (0d ago); within the ~31d refresh cadence."
           },
           "table_freshness": {
             "accelerators": {
@@ -6181,10 +6181,10 @@
               "last_changed_basis": "row_timestamp",
               "data_freshness": {
                 "validated_through": "2026-12-28",
-                "age_days": 3,
+                "age_days": 4,
                 "expected_cadence_days": 7,
                 "stale": false,
-                "note": "Confirmed 2026-12-28 (3d ago); within the ~7d refresh cadence."
+                "note": "Confirmed 2026-12-28 (4d ago); within the ~7d refresh cadence."
               }
             },
             "revenueForecast": {
@@ -6214,15 +6214,15 @@
             "bitDemand": {
               "kind": "refreshed",
               "refresh": "hbm-bits-refresh, monthly on the 1st at 10:00 UTC \u2014 derived from published capacity_signals",
-              "last_checked": "2026-12-01T10:00:55.496+00:00",
-              "last_changed": "2026-11-30",
+              "last_checked": "2027-01-01T10:00:50.298+00:00",
+              "last_changed": "2026-12-28",
               "last_changed_basis": "observed_week",
               "data_freshness": {
-                "validated_through": "2026-12-01",
-                "age_days": 30,
+                "validated_through": "2027-01-01",
+                "age_days": 0,
                 "expected_cadence_days": 31,
                 "stale": false,
-                "note": "Confirmed 2026-12-01 (30d ago); within the ~31d refresh cadence."
+                "note": "Confirmed 2027-01-01 (0d ago); within the ~31d refresh cadence."
               }
             }
           },
@@ -6773,10 +6773,10 @@
           "data_as_of": "2026-08-23",
           "data_freshness": {
             "validated_through": "2026-10-15",
-            "age_days": 77,
+            "age_days": 78,
             "expected_cadence_days": 7,
             "stale": true,
-            "note": "STALE: last confirmed 2026-10-15 (77d ago) \u2014 overdue vs the ~7d refresh cadence. The scheduled refresh has not re-validated this data."
+            "note": "STALE: last confirmed 2026-10-15 (78d ago) \u2014 overdue vs the ~7d refresh cadence. The scheduled refresh has not re-validated this data."
           },
           "dataSources": "TrendForce, Morgan Stanley, CSET, TechInsights, IEDM, public filings",
           "apiVersion": "1",
